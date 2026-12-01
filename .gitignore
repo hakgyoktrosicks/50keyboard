@@ -29,3 +29,8 @@ firmware/**/build/
 
 # Claude Code local settings
 .claude/settings.local.json
+
+# Datasheets: keep local copies only (manufacturer copyright); list sources in datasheets/README.md
+datasheets/*
+!datasheets/.gitkeep
+!datasheets/README.md
