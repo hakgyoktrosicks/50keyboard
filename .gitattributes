@@ -1,0 +1,15 @@
+* text=auto
+
+# Binary design and production files
+*.epro    binary
+*.eprj    binary
+*.zip     binary
+*.pdf     binary
+*.png     binary
+*.jpg     binary
+*.step    binary
+*.stp     binary
+*.stl     binary
+*.3mf     binary
+*.gbr     -diff
+*.drl     -diff

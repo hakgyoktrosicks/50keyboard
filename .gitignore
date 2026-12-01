@@ -1,0 +1,36 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# EasyEDA local backups / caches
+*.bak
+*.backup
+.easyeda/
+
+# KiCad backups, locks and caches
+*-backups/
+*.kicad_prl
+*.lck
+fp-info-cache
+_autosave-*
+*-bak
+\#auto_saved_files#
+
+# Generated production archives (keep the folder, regenerate on release)
+production/**/*.zip
+
+# Firmware build output
+firmware/**/.build/
+firmware/**/build/
+*.hex
+*.uf2
+*.bin
+
+# Claude Code local settings
+.claude/settings.local.json
