@@ -4577,7 +4577,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 25.4 105.41 0)
 			(hide yes)
 			(effects
@@ -4720,7 +4720,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 53.34 105.41 0)
 			(hide yes)
 			(effects
@@ -4863,7 +4863,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 81.28 105.41 0)
 			(hide yes)
 			(effects
@@ -5006,7 +5006,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 109.22 105.41 0)
 			(hide yes)
 			(effects
@@ -5149,7 +5149,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 137.16 105.41 0)
 			(hide yes)
 			(effects
@@ -5292,7 +5292,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 165.1 105.41 0)
 			(hide yes)
 			(effects
@@ -5435,7 +5435,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 220.98 105.41 0)
 			(hide yes)
 			(effects
@@ -5578,7 +5578,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 248.92 105.41 0)
 			(hide yes)
 			(effects
@@ -5721,7 +5721,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 276.86 105.41 0)
 			(hide yes)
 			(effects
@@ -5864,7 +5864,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 304.8 105.41 0)
 			(hide yes)
 			(effects
@@ -6007,7 +6007,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 332.74 105.41 0)
 			(hide yes)
 			(effects
@@ -6150,7 +6150,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 360.68 105.41 0)
 			(hide yes)
 			(effects
@@ -6293,7 +6293,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 25.4 138.43 0)
 			(hide yes)
 			(effects
@@ -6436,7 +6436,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 53.34 138.43 0)
 			(hide yes)
 			(effects
@@ -6579,7 +6579,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 81.28 138.43 0)
 			(hide yes)
 			(effects
@@ -6722,7 +6722,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 109.22 138.43 0)
 			(hide yes)
 			(effects
@@ -6865,7 +6865,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 137.16 138.43 0)
 			(hide yes)
 			(effects
@@ -7008,7 +7008,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 165.1 138.43 0)
 			(hide yes)
 			(effects
@@ -7151,7 +7151,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 220.98 138.43 0)
 			(hide yes)
 			(effects
@@ -7294,7 +7294,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 248.92 138.43 0)
 			(hide yes)
 			(effects
@@ -7437,7 +7437,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 276.86 138.43 0)
 			(hide yes)
 			(effects
@@ -7580,7 +7580,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 304.8 138.43 0)
 			(hide yes)
 			(effects
@@ -7723,7 +7723,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 332.74 138.43 0)
 			(hide yes)
 			(effects
@@ -7866,7 +7866,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 360.68 138.43 0)
 			(hide yes)
 			(effects
@@ -8009,7 +8009,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 25.4 171.45 0)
 			(hide yes)
 			(effects
@@ -8152,7 +8152,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 53.34 171.45 0)
 			(hide yes)
 			(effects
@@ -8295,7 +8295,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 81.28 171.45 0)
 			(hide yes)
 			(effects
@@ -8438,7 +8438,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 109.22 171.45 0)
 			(hide yes)
 			(effects
@@ -8581,7 +8581,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 137.16 171.45 0)
 			(hide yes)
 			(effects
@@ -8724,7 +8724,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 165.1 171.45 0)
 			(hide yes)
 			(effects
@@ -8867,7 +8867,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 220.98 171.45 0)
 			(hide yes)
 			(effects
@@ -9010,7 +9010,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 248.92 171.45 0)
 			(hide yes)
 			(effects
@@ -9153,7 +9153,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 276.86 171.45 0)
 			(hide yes)
 			(effects
@@ -9296,7 +9296,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 304.8 171.45 0)
 			(hide yes)
 			(effects
@@ -9439,7 +9439,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 332.74 171.45 0)
 			(hide yes)
 			(effects
@@ -9582,7 +9582,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 360.68 171.45 0)
 			(hide yes)
 			(effects
@@ -9725,7 +9725,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 25.4 204.47 0)
 			(hide yes)
 			(effects
@@ -9868,7 +9868,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 53.34 204.47 0)
 			(hide yes)
 			(effects
@@ -10011,7 +10011,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 81.28 204.47 0)
 			(hide yes)
 			(effects
@@ -10154,7 +10154,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 109.22 204.47 0)
 			(hide yes)
 			(effects
@@ -10297,7 +10297,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 137.16 204.47 0)
 			(hide yes)
 			(effects
@@ -10440,7 +10440,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 165.1 204.47 0)
 			(hide yes)
 			(effects
@@ -10583,7 +10583,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 220.98 204.47 0)
 			(hide yes)
 			(effects
@@ -10726,7 +10726,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 248.92 204.47 0)
 			(hide yes)
 			(effects
@@ -10869,7 +10869,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 276.86 204.47 0)
 			(hide yes)
 			(effects
@@ -11012,7 +11012,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 304.8 204.47 0)
 			(hide yes)
 			(effects
@@ -11155,7 +11155,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 332.74 204.47 0)
 			(hide yes)
 			(effects
@@ -11298,7 +11298,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 360.68 204.47 0)
 			(hide yes)
 			(effects
@@ -11441,7 +11441,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 25.4 237.49 0)
 			(hide yes)
 			(effects
@@ -11584,7 +11584,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 53.34 237.49 0)
 			(hide yes)
 			(effects
@@ -11727,7 +11727,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 81.28 237.49 0)
 			(hide yes)
 			(effects
@@ -11870,7 +11870,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 109.22 237.49 0)
 			(hide yes)
 			(effects
@@ -12013,7 +12013,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 137.16 237.49 0)
 			(hide yes)
 			(effects
@@ -12156,7 +12156,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 165.1 237.49 0)
 			(hide yes)
 			(effects
@@ -12299,7 +12299,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 220.98 237.49 0)
 			(hide yes)
 			(effects
@@ -12442,7 +12442,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 248.92 237.49 0)
 			(hide yes)
 			(effects
@@ -12585,7 +12585,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 276.86 237.49 0)
 			(hide yes)
 			(effects
@@ -12728,7 +12728,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 304.8 237.49 0)
 			(hide yes)
 			(effects
@@ -12871,7 +12871,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 332.74 237.49 0)
 			(hide yes)
 			(effects
@@ -13014,7 +13014,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 360.68 237.49 0)
 			(hide yes)
 			(effects
@@ -13156,7 +13156,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "50keyboard:ProMicro_Conthrough_FaceDown"
 			(at 101.6 55.88 0)
 			(hide yes)
 			(effects
