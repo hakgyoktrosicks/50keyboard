@@ -8,11 +8,6 @@ desktop.ini
 .idea/
 *.swp
 
-# EasyEDA local backups / caches
-*.bak
-*.backup
-.easyeda/
-
 # KiCad backups, locks and caches
 *-backups/
 *.kicad_prl

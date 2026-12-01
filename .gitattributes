@@ -1,8 +1,6 @@
 * text=auto
 
 # Binary design and production files
-*.epro    binary
-*.eprj    binary
 *.zip     binary
 *.pdf     binary
 *.png     binary
