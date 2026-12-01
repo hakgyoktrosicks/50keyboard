@@ -18,3 +18,13 @@
 ## Status
 
 Work in progress.
+
+## License
+
+Copyright (c) 2026 hakgyoktrosicks
+
+The hardware design files, case design and documentation in this repository are licensed under the CERN Open Hardware Licence Version 2 - Permissive (`CERN-OHL-P-2.0`). See [LICENSE](LICENSE).
+
+Firmware will be licensed separately (expected GPL-2.0-or-later, following QMK / Vial); its license will be stated in `firmware/` when added.
+
+Datasheets are not included; see [datasheets/README.md](datasheets/README.md) for their sources.
