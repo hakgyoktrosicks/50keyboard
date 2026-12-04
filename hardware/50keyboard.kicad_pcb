@@ -18206,7 +18206,7 @@
 			(drill 0.85)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/ROW0")
+			(net "/ROW5")
 			(uuid "3ba1b600-0f10-4df3-b32b-bde29d574cdc")
 		)
 		(pad "2" thru_hole circle
@@ -18215,7 +18215,7 @@
 			(drill 0.85)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/ROW1")
+			(net "/ROW6")
 			(uuid "078975e7-09b5-43b2-a7a6-b12de2f0e9b0")
 		)
 		(pad "3" thru_hole circle
@@ -18242,7 +18242,7 @@
 			(drill 0.85)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/ROW2")
+			(net "/ROW7")
 			(uuid "83e5e352-00d5-481a-ad2a-42ec6196c61c")
 		)
 		(pad "6" thru_hole circle
@@ -18251,7 +18251,7 @@
 			(drill 0.85)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/ROW3")
+			(net "/ROW8")
 			(uuid "d8eeaeed-5735-435a-b783-b5aa8b5806bb")
 		)
 		(pad "7" thru_hole circle
@@ -18260,7 +18260,7 @@
 			(drill 0.85)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/ROW4")
+			(net "/ROW9")
 			(uuid "192ded14-2f87-4e42-b231-bf85ca9246a9")
 		)
 		(pad "8" thru_hole circle
@@ -18269,7 +18269,7 @@
 			(drill 0.85)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/COL0")
+			(net "/COL3")
 			(uuid "a0c620e7-a9ef-47c0-b628-4007bc93a069")
 		)
 		(pad "9" thru_hole circle
@@ -18278,7 +18278,7 @@
 			(drill 0.85)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/COL1")
+			(net "/COL4")
 			(uuid "4ac131c0-ebb3-4525-87ac-f5d5155148e9")
 		)
 		(pad "10" thru_hole circle
@@ -18287,7 +18287,7 @@
 			(drill 0.85)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/COL2")
+			(net "/COL5")
 			(uuid "7e13941a-4a49-4f26-b764-b369dd4b5510")
 		)
 		(pad "11" thru_hole circle
@@ -18296,7 +18296,7 @@
 			(drill 0.85)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/COL3")
+			(net "/ENC_A")
 			(uuid "f9d9f9b0-2353-472e-b714-bcbd55f4cfb0")
 		)
 		(pad "12" thru_hole circle
@@ -18305,7 +18305,7 @@
 			(drill 0.85)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/COL4")
+			(net "/ENC_B")
 			(uuid "6a77a726-46d8-437c-89ff-05ecf9611e83")
 		)
 		(pad "13" thru_hole circle
@@ -18314,7 +18314,7 @@
 			(drill 0.85)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/COL5")
+			(net "/COL2")
 			(uuid "1c6e8565-864c-4e58-b574-6e29692022e2")
 		)
 		(pad "14" thru_hole circle
@@ -18323,7 +18323,7 @@
 			(drill 0.85)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/ENC_B")
+			(net "/COL1")
 			(uuid "e463fa69-346b-4f70-a16a-6b0b2b05c882")
 		)
 		(pad "15" thru_hole circle
@@ -18332,7 +18332,7 @@
 			(drill 0.85)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/ENC_A")
+			(net "/COL0")
 			(uuid "faa65f84-a46e-483b-a3ea-6150f436f2fe")
 		)
 		(pad "16" thru_hole circle
@@ -18341,7 +18341,7 @@
 			(drill 0.85)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/ROW9")
+			(net "/ROW4")
 			(uuid "1e000584-73fa-492f-87b1-b6605888d399")
 		)
 		(pad "17" thru_hole circle
@@ -18350,7 +18350,7 @@
 			(drill 0.85)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/ROW8")
+			(net "/ROW3")
 			(uuid "1f523e07-83f5-4329-8416-f53a111b4780")
 		)
 		(pad "18" thru_hole circle
@@ -18359,7 +18359,7 @@
 			(drill 0.85)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/ROW7")
+			(net "/ROW2")
 			(uuid "93583cf1-50c2-4b27-827f-d22d174bfc6e")
 		)
 		(pad "19" thru_hole circle
@@ -18368,7 +18368,7 @@
 			(drill 0.85)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/ROW6")
+			(net "/ROW1")
 			(uuid "84c204c5-0873-4946-b39a-f26c87a6324b")
 		)
 		(pad "20" thru_hole circle
@@ -18377,7 +18377,7 @@
 			(drill 0.85)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/ROW5")
+			(net "/ROW0")
 			(uuid "e8d644be-4c4a-4c19-9fdd-5c5954020e27")
 		)
 		(pad "21" thru_hole circle
