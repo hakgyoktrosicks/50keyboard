@@ -235,15 +235,15 @@
 			(uuid "e5a3e2e2-646f-4bfd-89bc-0fc64e11558f")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "c8707ca9-342b-4aa7-8d7d-a729727e25d3")
+			(uuid "eb1decf3-0a81-4ced-b61f-223993acadbb")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -503,15 +503,15 @@
 			(uuid "b0cc5905-75dc-44ca-942b-c9d195678270")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "629205b9-0149-48e7-8a35-019343da6d65")
+			(uuid "6f8eae40-4422-451f-bec2-68a86e655874")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -771,15 +771,15 @@
 			(uuid "0163e1e3-dc95-48e6-a171-4bc5415902cc")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "00f3bfcc-6da3-4be9-bc9a-e111914e8f8f")
+			(uuid "d17068d4-3243-4f01-adfc-e5bcc8398667")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -1039,15 +1039,15 @@
 			(uuid "c3cc1821-27e6-4530-a3f7-bff856ce5468")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "0129ec65-7e21-47c6-9ca7-76728fb0bc92")
+			(uuid "7d85d5a1-e2cb-45ab-ae9e-91c678e9d0fd")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -1307,15 +1307,15 @@
 			(uuid "12cee7bf-e0c4-4484-acca-574263b3bb7d")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "a9d70310-d157-4a56-af54-29aea3f84c92")
+			(uuid "ea0059ce-72cf-4a13-ab5e-2b764bfbe9fd")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -1575,15 +1575,15 @@
 			(uuid "8859d0a1-915f-4e6f-b25a-a40fe0c76b28")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "772b4e09-2845-4817-b268-996cbe34171d")
+			(uuid "f790a21c-d94e-42ce-83cc-fd7709b19869")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -1843,15 +1843,15 @@
 			(uuid "bc7b86ec-f6f8-4739-8381-023e95e65954")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "31a7c0ce-7757-477d-b8d3-2967816f5ba0")
+			(uuid "d84aeaba-a5b1-4e14-b239-18383c376d6a")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -2111,15 +2111,15 @@
 			(uuid "95819707-8cbb-4be5-9a22-c50fca63cfdf")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "cd6fca00-95b5-4fc2-8ff8-bcd2e548fdab")
+			(uuid "7c094800-5b97-451e-bf2f-f44b0c0f20d2")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -2379,15 +2379,15 @@
 			(uuid "022b27f1-447a-4e36-9a94-1a585d2cbd59")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "187eaefd-87f0-41fc-bf4c-a7ffc26ddec6")
+			(uuid "153b9bf0-7eed-4fca-9653-41ca2b6af54d")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -2647,15 +2647,15 @@
 			(uuid "208a8464-401f-4ce9-9f89-8e3d0dce467d")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "46fea0dc-90c9-4ac0-87bb-94bcad87c5f3")
+			(uuid "4c342c87-d472-4278-922f-73a77311b3da")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -2915,15 +2915,15 @@
 			(uuid "923fc37d-405a-4187-a23d-8d9db31c23c6")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "b3c8d98e-de9f-428a-b3bd-edd51566b196")
+			(uuid "60ef668f-fe95-4c12-9da4-826329879297")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -3183,15 +3183,15 @@
 			(uuid "588eb152-f7be-4434-898f-07a784cfee44")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "bfea6b1b-223d-4e33-a492-1f193508b696")
+			(uuid "17b65f67-62c4-41d5-bf3a-e1f8a5e1ffd9")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -3451,15 +3451,15 @@
 			(uuid "e8f62247-575d-4798-925c-da335a57e2f7")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "1023008f-01d6-4033-afb1-2efefee4b5cd")
+			(uuid "fd61d0d4-77fe-4f42-af01-84f2e9ede15b")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -3719,15 +3719,15 @@
 			(uuid "8df7e2b2-85f1-40da-adb6-5d097910c2f9")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "a9599309-9051-4bf7-97e0-752d4a6aa88d")
+			(uuid "89bf6ba5-efc9-4b91-8ad1-7b1e60f95a29")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -3987,15 +3987,15 @@
 			(uuid "b0e1dae3-b1d6-49bb-bf40-b0b04aaa6573")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "eec34b29-15a5-4f8d-9a5c-a76a6a05afd6")
+			(uuid "655a4250-e85e-4342-893c-605368524ec2")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -4104,6 +4104,104 @@
 			(roundrect_rratio 0.1)
 			(net "Net-(D24-A)")
 			(uuid "715af34b-0acb-4ca2-9791-527d7d627124")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
+		(layer "F.Cu")
+		(uuid "33021dea-6cbb-4528-a254-e7c3a388ebe6")
+		(at 243.5 127.175)
+		(descr "Mounting Hole 2.2mm, M2, no annular, generated by kicad-footprint-generator mountinghole.py")
+		(tags "mountinghole M2")
+		(property "Reference" "H9"
+			(at 0 -3.15 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "7c0a66df-42d2-4191-a1b7-0173f169f9b0")
+			(effects
+				(font
+					(size 1 1)
+					(line_spacing 0)
+				)
+			)
+		)
+		(property "Value" "MountingHole_2.2mm_M2"
+			(at 0 3.15 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "8bb50010-2f91-4115-b511-155d46870158")
+			(effects
+				(font
+					(size 1 1)
+					(line_spacing 0)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ecebcc10-8b5b-4601-87de-b133e8886a29")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4aa30383-60c4-49d3-9a98-800ee7448e2f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 2.2 0)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(fill no)
+			(layer "Cmts.User")
+			(uuid "ef9ec81f-1d5e-4d34-b1ed-24e734c89f27")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 2.45 0)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "04e97a76-d052-447c-9e94-9a01d0c94ae3")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "d6bcf4ba-a7f2-4aac-a684-231bddb172dd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 2.2 2.2)
+			(drill 2.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "6218e87e-aa69-4f12-84ca-cf286014937e")
 		)
 		(embedded_fonts no)
 	)
@@ -4255,15 +4353,15 @@
 			(uuid "da784f48-bb5f-484e-962a-c712b8ad2952")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "727bf2a2-f9f3-49c6-b43b-16e3d8408c33")
+			(uuid "89996409-71c9-48cc-b13a-5c84c5a854f4")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -4372,6 +4470,104 @@
 			(roundrect_rratio 0.1)
 			(net "Net-(D49-A)")
 			(uuid "e87244ac-d759-448e-8490-987aaf4ebe1b")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
+		(layer "F.Cu")
+		(uuid "373dfbcb-152a-4127-ad76-bfd350b0d6d5")
+		(at 53 146.225)
+		(descr "Mounting Hole 2.2mm, M2, no annular, generated by kicad-footprint-generator mountinghole.py")
+		(tags "mountinghole M2")
+		(property "Reference" "H3"
+			(at 0 -3.15 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "df831d58-a973-4a08-9e5a-5b9aa5e49c18")
+			(effects
+				(font
+					(size 1 1)
+					(line_spacing 0)
+				)
+			)
+		)
+		(property "Value" "MountingHole_2.2mm_M2"
+			(at 0 3.15 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "359d7214-c405-4136-8c43-364382b12e7e")
+			(effects
+				(font
+					(size 1 1)
+					(line_spacing 0)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9518f30a-49ee-4011-a519-6a1e1935830c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3ce0c21b-fa88-4200-8aba-7a1f1d759053")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 2.2 0)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(fill no)
+			(layer "Cmts.User")
+			(uuid "709d2acf-509a-42fb-a72c-5c8414ead88e")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 2.45 0)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "48a0f526-f700-47da-a432-6ff6bb1dcdbb")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "3a86efb9-1329-4c1d-ae31-85cec03b6a3f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 2.2 2.2)
+			(drill 2.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "6f04b8db-83be-42d8-9096-fb9f26c6eb35")
 		)
 		(embedded_fonts no)
 	)
@@ -4523,15 +4719,15 @@
 			(uuid "907e61f3-0686-4bd0-9508-5aac93e75bbe")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "2222950e-5fc4-4260-8a34-27555eeacb42")
+			(uuid "ecc1ac01-fa95-4ccf-8c46-fe99c073c980")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -4640,6 +4836,104 @@
 			(roundrect_rratio 0.1)
 			(net "Net-(D55-A)")
 			(uuid "8ccb7a93-9e3e-47f2-8cae-5d47fddddd9c")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
+		(layer "F.Cu")
+		(uuid "4798f27d-8029-4b92-ac41-96d38d35bd73")
+		(at 300.65 70.025)
+		(descr "Mounting Hole 2.2mm, M2, no annular, generated by kicad-footprint-generator mountinghole.py")
+		(tags "mountinghole M2")
+		(property "Reference" "H10"
+			(at 0 -3.15 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "78cd4fac-e025-4935-ac03-4a236fb56773")
+			(effects
+				(font
+					(size 1 1)
+					(line_spacing 0)
+				)
+			)
+		)
+		(property "Value" "MountingHole_2.2mm_M2"
+			(at 0 3.15 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "57b853b9-aae6-4e01-9d3c-6500754c1b50")
+			(effects
+				(font
+					(size 1 1)
+					(line_spacing 0)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0b4cc5ae-27e9-463e-bc92-e69a743949c4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "462db47b-07bb-4a13-8052-175e66e2afb4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 2.2 0)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(fill no)
+			(layer "Cmts.User")
+			(uuid "0ac94bba-6ff9-44c2-a0cf-25c6bb02b6aa")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 2.45 0)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "447cf6a0-624b-40bd-91d0-c6a8fe310574")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "8fa2c09b-86d8-4c34-a8be-6c46ed0bfc21")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 2.2 2.2)
+			(drill 2.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "7c1605dc-59db-4464-b555-f4c9afe26598")
 		)
 		(embedded_fonts no)
 	)
@@ -4791,15 +5085,15 @@
 			(uuid "479b4894-a464-44b7-ba3f-a910824be13f")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "b129f51d-d399-4be8-8e0a-6f8870c76a0a")
+			(uuid "3ce0549a-33aa-47d3-9c75-9e92301a7510")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -4908,6 +5202,104 @@
 			(roundrect_rratio 0.1)
 			(net "Net-(D2-A)")
 			(uuid "c82fec14-421e-4602-aa3a-cb1e176b2256")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
+		(layer "F.Cu")
+		(uuid "4a49913f-76f2-4749-aac3-2b1bfbdcaafb")
+		(at 110.15 89.075)
+		(descr "Mounting Hole 2.2mm, M2, no annular, generated by kicad-footprint-generator mountinghole.py")
+		(tags "mountinghole M2")
+		(property "Reference" "H4"
+			(at 0 -3.15 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "c123e866-e200-49ac-b38a-f3c55277348e")
+			(effects
+				(font
+					(size 1 1)
+					(line_spacing 0)
+				)
+			)
+		)
+		(property "Value" "MountingHole_2.2mm_M2"
+			(at 0 3.15 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "81f0a38a-2c3d-408f-90f5-0c3a271ca88d")
+			(effects
+				(font
+					(size 1 1)
+					(line_spacing 0)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c380df98-0374-4456-b323-fafe1c253f63")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a7a21328-98ff-496e-90e9-f911ec9f9486")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 2.2 0)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(fill no)
+			(layer "Cmts.User")
+			(uuid "c59b855d-d72d-4d68-a893-fbebb0af6623")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 2.45 0)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "01a75b51-d158-4080-becb-7ab07bc4785a")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "01cd3761-97e8-48cb-a2cb-5710fca3e45c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 2.2 2.2)
+			(drill 2.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "29914995-d781-4819-b2af-28668c3b68dd")
 		)
 		(embedded_fonts no)
 	)
@@ -5059,15 +5451,15 @@
 			(uuid "d83ff440-c8b6-4cd9-b6b6-d4c97364a4e5")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "927c9895-1e3a-459c-b5a7-e5c5f7b2a69d")
+			(uuid "568a5d2b-3ed5-486f-9b35-bee9acb2d15a")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -5327,15 +5719,15 @@
 			(uuid "5f56f7ef-b43e-41a4-b0f1-65a29b63bba9")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "cdc707d5-2563-4cf0-8f7e-88aa9c94a3bf")
+			(uuid "360bc18e-c6f9-4cfb-bfa8-2ea55a7d0266")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -5595,15 +5987,15 @@
 			(uuid "17b702ef-4af9-42c8-8778-973d26b58944")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "7c81e067-3ca9-468e-b00a-ca36fcc40c14")
+			(uuid "12644968-5f8f-41c9-9a1a-9da3bd585f23")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -5863,15 +6255,15 @@
 			(uuid "cb0f63be-0677-45d8-9562-4765d95d94e1")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "448a27f0-f71b-4a1e-9264-0f6efd8629a3")
+			(uuid "ee0bddeb-ad1a-4ce9-84e6-f94ae1c3138d")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -6131,15 +6523,15 @@
 			(uuid "764275da-7018-44a7-b476-fe7470e09e53")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "c5ef315a-6d10-45d7-97ba-a1ef01aa62ab")
+			(uuid "c928bde9-2677-4c71-8eb1-f8f92073e9e0")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -6399,15 +6791,15 @@
 			(uuid "71668006-9ab1-4b9c-8802-99f39d224ba5")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "3cb7153d-27d8-4cf9-8143-395e33864063")
+			(uuid "cc19201e-30a7-411e-9708-335034d4eea3")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -6667,15 +7059,15 @@
 			(uuid "d4148ff6-c465-4581-ae20-4309fac100e6")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "f4c50102-a954-4f2d-8f53-325d80e1b170")
+			(uuid "0a8c27cb-3c77-4f14-a039-3ad18217d524")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -6935,15 +7327,15 @@
 			(uuid "d80ae573-bbf2-49ad-9e98-4ffb899a4832")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "bbd8fab5-28fe-442d-a4e8-f602aa71967c")
+			(uuid "9354e11f-f87f-4bec-a81d-05613d1485e0")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -7203,15 +7595,15 @@
 			(uuid "2c41a52e-78d4-49f3-8fe7-6147a20cdf7b")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "71d067d9-b69f-4e65-aadb-5558564b53e2")
+			(uuid "5640c300-72b4-4308-8f1b-0b5f635841e2")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -7471,15 +7863,15 @@
 			(uuid "963a9096-d679-4dec-9925-34101dafde15")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "e67de6a7-37cc-4eae-b1b3-bdfb38ccb07d")
+			(uuid "3c86b5e0-75ba-4e74-a102-d2722f0ab35a")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -7739,15 +8131,15 @@
 			(uuid "e5ebb2ca-78cb-4e1f-9a46-977b453805b5")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "0d37f090-0a0f-4f1c-a0d8-381dfceb93d5")
+			(uuid "862981eb-71a0-48f2-a03b-14e402241727")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -8007,15 +8399,15 @@
 			(uuid "a5dca6f6-ae23-4ef0-ac76-dcd0055109b1")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "a8b17775-cfc8-4048-b685-e04242e4f528")
+			(uuid "f374f8d9-1773-4396-b154-d79106475858")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -8275,15 +8667,15 @@
 			(uuid "70b62d62-e0e8-413e-939e-563f9d1fad65")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "b082d3c6-6ed7-4a07-a01b-5415fed86a0c")
+			(uuid "9f604ec3-de00-4d14-a108-e75e12fcf7a9")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -8543,15 +8935,15 @@
 			(uuid "aa66be01-0333-4c66-bf10-1bb4bf70b5c3")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "e6e3c93d-2afc-48fa-89aa-52b615a84b9a")
+			(uuid "7d936bbd-4e49-4c5d-bb29-5ba2e310171f")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -9149,15 +9541,15 @@
 			(uuid "24ed2227-f15c-4207-b30d-8beb14a4417d")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "822b3ea2-d74f-4a41-a212-4d071949fae7")
+			(uuid "615eb422-0075-48cc-88e1-364fc5e565a8")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -9417,15 +9809,15 @@
 			(uuid "19dd3604-cbbc-440a-aea9-072322009401")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "fcecd2a4-a830-4a7c-b57a-2ee665d99ae7")
+			(uuid "2259d12f-65c3-4298-b517-921d63b93f99")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -9534,6 +9926,202 @@
 			(roundrect_rratio 0.1)
 			(net "Net-(D34-A)")
 			(uuid "f40783b8-69e4-4149-8b1d-be378589a15f")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
+		(layer "F.Cu")
+		(uuid "7f417fab-2053-4c75-bca3-58d35d299e32")
+		(at 110.15 127.175)
+		(descr "Mounting Hole 2.2mm, M2, no annular, generated by kicad-footprint-generator mountinghole.py")
+		(tags "mountinghole M2")
+		(property "Reference" "H5"
+			(at 0 -3.15 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "7f2e660c-beb6-41ef-879a-a15a33362780")
+			(effects
+				(font
+					(size 1 1)
+					(line_spacing 0)
+				)
+			)
+		)
+		(property "Value" "MountingHole_2.2mm_M2"
+			(at 0 3.15 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "538c6e80-4183-471f-93ce-12732b7f02f1")
+			(effects
+				(font
+					(size 1 1)
+					(line_spacing 0)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fa9b1f0b-7ef1-4dc7-9aeb-39abd4131295")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2dfe68b1-fc94-4a27-b258-2c0596d2b3c4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 2.2 0)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(fill no)
+			(layer "Cmts.User")
+			(uuid "e1c9a89f-80f2-4894-8ec7-9e77782a90eb")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 2.45 0)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "903c9086-738d-4a1f-bfa3-95e5c84f3383")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "9a36a27d-b08c-4dfc-9949-8aea53781a52")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 2.2 2.2)
+			(drill 2.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "5a1f2b45-97fe-4911-9fed-4ac8c9f55205")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
+		(layer "F.Cu")
+		(uuid "7f63f7cb-a9b9-4bb8-ae93-8d67529c3cec")
+		(at 176.825 122.5)
+		(descr "Mounting Hole 2.2mm, M2, no annular, generated by kicad-footprint-generator mountinghole.py")
+		(tags "mountinghole M2")
+		(property "Reference" "H7"
+			(at 0 -3.15 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "2aeb463d-041c-437a-9c88-2ad8ae7d0b5a")
+			(effects
+				(font
+					(size 1 1)
+					(line_spacing 0)
+				)
+			)
+		)
+		(property "Value" "MountingHole_2.2mm_M2"
+			(at 0 3.15 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e0b74a79-158e-4503-ba10-20e81c394d8b")
+			(effects
+				(font
+					(size 1 1)
+					(line_spacing 0)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "458dc120-c691-4199-88f2-62aa373a0d76")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0e8b6901-15af-4a9c-9c6c-be2417e73d17")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 2.2 0)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(fill no)
+			(layer "Cmts.User")
+			(uuid "d5ff6c02-e155-4bae-883e-249799d73435")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 2.45 0)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "39186812-75ed-4f0f-8aed-d982d26387a6")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "31cfc3e3-44f5-4491-a332-b1fd7dbefe76")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 2.2 2.2)
+			(drill 2.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "ca689485-10ff-4e30-9997-1c9dd75c379c")
 		)
 		(embedded_fonts no)
 	)
@@ -9685,15 +10273,15 @@
 			(uuid "b28cde72-3738-42df-8752-6b7848da9b07")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "2dcd500f-76fb-42f9-b1a4-c730c07492c8")
+			(uuid "a587dba6-08c7-46a6-a326-65e15a5ba15f")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -9953,15 +10541,15 @@
 			(uuid "9bcf0805-cad7-4a02-b091-c7b19ae382f3")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "68902919-6b6a-49b2-a0a9-57f9fc1297b9")
+			(uuid "e94a158d-38b0-425f-9364-55f80fe1e20b")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -10070,6 +10658,202 @@
 			(roundrect_rratio 0.1)
 			(net "Net-(D44-A)")
 			(uuid "6d74cbd4-2f03-4784-9546-571943c200ed")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
+		(layer "F.Cu")
+		(uuid "88f7b781-ab8b-4850-bb0d-a93776812f1f")
+		(at 176.825 94.5)
+		(descr "Mounting Hole 2.2mm, M2, no annular, generated by kicad-footprint-generator mountinghole.py")
+		(tags "mountinghole M2")
+		(property "Reference" "H6"
+			(at 0 -3.15 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "b10a21a4-85a8-4cf4-b5d7-6d53b261926d")
+			(effects
+				(font
+					(size 1 1)
+					(line_spacing 0)
+				)
+			)
+		)
+		(property "Value" "MountingHole_2.2mm_M2"
+			(at 0 3.15 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "df17554b-ea96-4d66-bd75-accbae03b468")
+			(effects
+				(font
+					(size 1 1)
+					(line_spacing 0)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0916f59f-f935-44a3-a6dd-fd31fe5fe5f2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "33fdf55b-60d1-4ddc-9bbd-bde220cfc501")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 2.2 0)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(fill no)
+			(layer "Cmts.User")
+			(uuid "f76e9889-0fba-43b7-8a99-0abd2b0d47f3")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 2.45 0)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "c57da0d8-a644-42d5-b933-e691da598cf0")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "583c76e9-38ad-4f1b-9198-48c3a181d79b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 2.2 2.2)
+			(drill 2.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "3171ff8d-6583-43e4-a0cc-28f13bf1e58a")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
+		(layer "F.Cu")
+		(uuid "8e265e64-2072-49cc-acac-c36bdda72c52")
+		(at 243.5 89.075)
+		(descr "Mounting Hole 2.2mm, M2, no annular, generated by kicad-footprint-generator mountinghole.py")
+		(tags "mountinghole M2")
+		(property "Reference" "H8"
+			(at 0 -3.15 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "320c7603-ffb9-453a-b830-b740388016d7")
+			(effects
+				(font
+					(size 1 1)
+					(line_spacing 0)
+				)
+			)
+		)
+		(property "Value" "MountingHole_2.2mm_M2"
+			(at 0 3.15 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "0d2a69a1-0b6b-49db-8ea8-e5e3f3a72589")
+			(effects
+				(font
+					(size 1 1)
+					(line_spacing 0)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e78c92b1-fba2-418b-b7a0-b846cba632cc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f6b67b6f-58ac-451a-8444-26a8b30430b8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 2.2 0)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(fill no)
+			(layer "Cmts.User")
+			(uuid "91974ced-e657-4dbb-ab0b-46131e72bdb3")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 2.45 0)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "2542d442-8ea1-4cb3-be33-3c7105a9fdbf")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "f0e0b031-6717-48d4-a1c1-d3803823c7c1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 2.2 2.2)
+			(drill 2.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "8b3f096e-f119-46f6-a9c3-707383a0bc54")
 		)
 		(embedded_fonts no)
 	)
@@ -10597,15 +11381,15 @@
 			(uuid "1316c4ce-6c27-45bb-b1fe-fd19cdf38cf2")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "6888e9c8-34d1-4fce-bfaf-eff337514f95")
+			(uuid "3b2f5554-8d08-499e-ae71-1310fc91f77e")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -10865,15 +11649,15 @@
 			(uuid "b5632a79-17d9-43fa-9300-1ba4277fecf7")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "82d12db3-e567-4a8c-bd40-9efbf9d2bbeb")
+			(uuid "97c77bd1-f3aa-4024-83c9-b0e178d94388")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -11133,15 +11917,15 @@
 			(uuid "c537987e-9a73-489f-b447-3ec39018ccb3")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "4c450866-59c5-4ca0-8ee5-abbce151523f")
+			(uuid "986b360b-6e93-42b0-91f4-119fa0997fec")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -11401,15 +12185,15 @@
 			(uuid "7460b640-198f-4c7b-93a8-d4bf47abf638")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "1fe04295-93ee-491c-bb52-859a80285ed9")
+			(uuid "3547f9b5-c05b-4045-bd7b-bcfa95f4dab9")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -11669,15 +12453,15 @@
 			(uuid "d9ecd172-778b-4743-8746-48308c439780")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "6066b5f1-7e51-46df-a651-bd1b7a4b40a0")
+			(uuid "bf85fc8b-68bb-4268-b671-664f5e856c19")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -11937,15 +12721,15 @@
 			(uuid "f21f55ac-ef00-4d41-9158-95e430ae6d46")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "00a9babd-95a7-4b5b-9f95-2612daf0b370")
+			(uuid "b36300c4-67db-40ac-931e-c1f7baff2978")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -12205,15 +12989,15 @@
 			(uuid "473b48c4-5736-43b2-bbc1-3a35e1c70d78")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "1ae9bb00-6efc-4ada-babc-8efe77aaf8fc")
+			(uuid "d9e7772d-43cd-4ba9-b6a5-1450423c0e1e")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -12473,15 +13257,15 @@
 			(uuid "8e533361-7bc4-43be-a441-fee195869c95")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "f9da3af5-cd24-4e97-be9b-1b859149de96")
+			(uuid "b467f79f-1e75-4ad8-a3f6-f3232c1c169e")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -12590,6 +13374,202 @@
 			(roundrect_rratio 0.1)
 			(net "Net-(D1-A)")
 			(uuid "20483dc4-2973-439d-b525-186dab6c6854")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
+		(layer "F.Cu")
+		(uuid "b02e1908-fd39-4f57-b97f-9c55bb7cb6c1")
+		(at 300.65 146.225)
+		(descr "Mounting Hole 2.2mm, M2, no annular, generated by kicad-footprint-generator mountinghole.py")
+		(tags "mountinghole M2")
+		(property "Reference" "H12"
+			(at 0 -3.15 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "09df42b9-6f35-4192-b45a-a5ba418e219a")
+			(effects
+				(font
+					(size 1 1)
+					(line_spacing 0)
+				)
+			)
+		)
+		(property "Value" "MountingHole_2.2mm_M2"
+			(at 0 3.15 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "7603f8a3-95c4-431e-9a0e-909659bbf2b8")
+			(effects
+				(font
+					(size 1 1)
+					(line_spacing 0)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7e171919-7949-4a0f-a757-76afffaa1637")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b3b96e8c-f7e9-419d-a870-e35fefc251ae")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 2.2 0)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(fill no)
+			(layer "Cmts.User")
+			(uuid "05b8be0a-b8ee-4a65-97cf-8c50dcd22e47")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 2.45 0)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "3720f3ef-18ad-4054-a36b-806dcead9d7b")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "2a780cdd-73ac-4483-8f94-56420412b166")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 2.2 2.2)
+			(drill 2.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "978d2297-2d17-4352-8fae-6bfc3d722a3f")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
+		(layer "F.Cu")
+		(uuid "b27c18d5-1931-42ef-9354-e70ab91f9ecd")
+		(at 53 108.125)
+		(descr "Mounting Hole 2.2mm, M2, no annular, generated by kicad-footprint-generator mountinghole.py")
+		(tags "mountinghole M2")
+		(property "Reference" "H2"
+			(at 0 -3.15 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "a869ae4b-4c7d-4906-989a-3ef9ca0ea354")
+			(effects
+				(font
+					(size 1 1)
+					(line_spacing 0)
+				)
+			)
+		)
+		(property "Value" "MountingHole_2.2mm_M2"
+			(at 0 3.15 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "33ef865a-a2e3-4bf0-9f07-862e2731ede8")
+			(effects
+				(font
+					(size 1 1)
+					(line_spacing 0)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "037cbc86-3c5f-403b-8441-74d77e78c9c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4c65290a-e95d-44fa-9f6a-3bf12eca75a4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 2.2 0)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(fill no)
+			(layer "Cmts.User")
+			(uuid "b343fc4f-f925-4ddb-872c-ba89bd283ea3")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 2.45 0)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "64c7aa58-6494-4372-85f8-e7b88f5905ad")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "336fe81c-0a13-4011-8219-1c21b5a1a7ed")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 2.2 2.2)
+			(drill 2.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "b7c5e6cb-2fde-4b3f-8a6d-f57b33984751")
 		)
 		(embedded_fonts no)
 	)
@@ -12741,15 +13721,15 @@
 			(uuid "f492f518-3ee3-4187-9081-eba1dc471816")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "9abf3f26-7995-4d4d-a323-c1aa7d9adeb3")
+			(uuid "510f876a-8c03-4618-9a97-0d08d23f4437")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -12858,6 +13838,104 @@
 			(roundrect_rratio 0.1)
 			(net "Net-(D46-A)")
 			(uuid "7d63dd8e-b297-48fb-a81f-da11b406cc98")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
+		(layer "F.Cu")
+		(uuid "bc38b6fe-4d9a-4547-a483-d7c524b3fabb")
+		(at 53 70.025)
+		(descr "Mounting Hole 2.2mm, M2, no annular, generated by kicad-footprint-generator mountinghole.py")
+		(tags "mountinghole M2")
+		(property "Reference" "H1"
+			(at 0 -3.15 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "fcc8014d-5edc-4998-b143-d79fb4bad90c")
+			(effects
+				(font
+					(size 1 1)
+					(line_spacing 0)
+				)
+			)
+		)
+		(property "Value" "MountingHole_2.2mm_M2"
+			(at 0 3.15 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "bce7702b-786b-4529-9caa-04c5ba2e8e76")
+			(effects
+				(font
+					(size 1 1)
+					(line_spacing 0)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "04b1deef-065f-4a47-a122-82060056e6c1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9d1f6bec-607b-43dc-bae1-761c5eb91097")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 2.2 0)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(fill no)
+			(layer "Cmts.User")
+			(uuid "9f683393-683c-4313-8ca9-fa083ae538dd")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 2.45 0)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "958aeb34-afb3-4c62-8142-9f41c3ed23e5")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "d0cda306-a7a6-4ab0-a98c-dc11fcf60292")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 2.2 2.2)
+			(drill 2.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "3fc9506b-9ff7-4cee-8379-66c8ca1c20b7")
 		)
 		(embedded_fonts no)
 	)
@@ -13009,15 +14087,15 @@
 			(uuid "5950acad-7a03-4fd9-b0d2-50417ca37ffe")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "7c4bb222-3e24-4b81-ae5b-d79157488fba")
+			(uuid "1eeb2cda-2e01-4a75-ae41-c3bbcb6b75c5")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -13277,15 +14355,15 @@
 			(uuid "e3b3ddab-df10-4199-81ed-421af16ba66c")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "97975f13-4e22-41b0-9acd-deae808ed626")
+			(uuid "61b6ede1-63af-4741-bd76-9114477aac35")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -13545,15 +14623,15 @@
 			(uuid "45ccbeb9-c85a-43c4-a0bf-3228c4efafbd")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "441d1e4d-3875-4649-bfa1-880c5ee9b7e0")
+			(uuid "2cce18fc-e12d-42dd-80a7-d7027fff4b14")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -13813,15 +14891,15 @@
 			(uuid "b818a6d1-9083-4a0e-9661-2ca0c187d0ce")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "e60809f3-24a3-407f-9455-9599f01f4a35")
+			(uuid "da821312-cfd4-4aaf-b847-97290217dcfe")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -14081,15 +15159,15 @@
 			(uuid "78024f28-bf98-40d5-80b3-13b89ea8efec")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "60d6885d-cf0b-47d1-97e9-827c757c5ae6")
+			(uuid "fd493459-b199-48cc-81d8-130fd35aa643")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -14349,15 +15427,15 @@
 			(uuid "161a763f-e0f3-4b22-a4b0-542a86192a48")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "a3dfc83b-726c-4725-bbb2-68945a5ed929")
+			(uuid "5ec0869e-aac0-4dde-806b-62261fcc3bfe")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -14617,15 +15695,15 @@
 			(uuid "5d051c3d-e704-465d-9cbf-deee523bcfed")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "cf8846df-5c5f-4e09-966e-dd634e29bcf3")
+			(uuid "494f85d2-8579-4633-8d74-291349dcb8de")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -14885,15 +15963,15 @@
 			(uuid "73ae03f0-235d-4da2-8315-1d3f258836aa")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "7b67f500-318e-4365-87b0-b1fe76a77412")
+			(uuid "7b2190a2-6f80-4d46-b408-9fb0e951e918")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -15153,15 +16231,15 @@
 			(uuid "71ee9036-10c5-4b03-a1a1-99fe9133cb05")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "2e414e3f-8b59-48fe-aab4-620b214678e8")
+			(uuid "18321500-6522-4ac8-b2ee-a3fcabe4ae82")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -15421,15 +16499,15 @@
 			(uuid "47ee0b5f-27ac-4fa9-856b-815eaa77f21f")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "ba865cca-3b3a-4ae3-8aea-35ca4c538949")
+			(uuid "790a2d81-83e6-413f-b807-547290c8789c")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -15689,15 +16767,15 @@
 			(uuid "38da0ca1-53fb-41ea-bb7a-56fe8739e1a8")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "b8b27dd0-e39a-457c-81d7-74630c82fe10")
+			(uuid "4cfe1adc-3cf1-4f62-bab0-64916fe7231b")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -15957,15 +17035,15 @@
 			(uuid "13517ba3-5652-47b1-b1f3-0cb3a36aa0f3")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "f55cda3c-0be3-46ca-86b0-8b0c8b4efac6")
+			(uuid "aa86d3dc-4c53-4bdc-ad82-1102fbebe287")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -16074,6 +17152,104 @@
 			(roundrect_rratio 0.1)
 			(net "Net-(D33-A)")
 			(uuid "330490f3-1cf9-4197-9ae1-78361eb8ec9b")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
+		(layer "F.Cu")
+		(uuid "f3d34315-f6cc-4b35-81eb-cb745b08e860")
+		(at 300.65 108.125)
+		(descr "Mounting Hole 2.2mm, M2, no annular, generated by kicad-footprint-generator mountinghole.py")
+		(tags "mountinghole M2")
+		(property "Reference" "H11"
+			(at 0 -3.15 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "61a8a1b8-5748-44c4-bf84-a1b422892972")
+			(effects
+				(font
+					(size 1 1)
+					(line_spacing 0)
+				)
+			)
+		)
+		(property "Value" "MountingHole_2.2mm_M2"
+			(at 0 3.15 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "a40eeaec-8fd5-4b57-85fb-33ca23900ebc")
+			(effects
+				(font
+					(size 1 1)
+					(line_spacing 0)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9e2447c6-06d2-4dc2-b7cb-8775ba1e6fdf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ae8f1dfa-d99c-49a6-b50b-505439de134f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 2.2 0)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(fill no)
+			(layer "Cmts.User")
+			(uuid "c1ed1f18-f143-4983-8e25-ce75c8e99f40")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 2.45 0)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "01e72f4f-6521-4ff9-b4d7-f88c6bb41203")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "91bc9b67-b652-447e-9195-78d03ebe36b8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 2.2 2.2)
+			(drill 2.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "7e0cf2ff-1c30-4b86-b4fe-81ab5bcc916f")
 		)
 		(embedded_fonts no)
 	)
@@ -16225,15 +17401,15 @@
 			(uuid "5aacaf97-e25e-4074-8607-8d493b52c84e")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "8c5357c3-2770-4c62-9b06-088b16009e24")
+			(uuid "2f30adaf-a824-422b-a88b-bb2b8e8fb24d")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -16493,15 +17669,15 @@
 			(uuid "6b035dcb-521e-4005-b59f-796a0ebe0a63")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "93c65865-8260-4e7a-baec-8d9ae1c4c126")
+			(uuid "edfddd5b-ab13-4b21-a9f5-2f761c9d7d43")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
@@ -16761,15 +17937,15 @@
 			(uuid "702549e1-39c3-472e-99f2-34d895146c17")
 		)
 		(fp_rect
-			(start -7.5 -7.5)
-			(end 7.5 7.5)
+			(start -7 -7)
+			(end 7 7)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
-			(uuid "cdf3457b-aeaa-460f-97e4-fcdca0e61004")
+			(uuid "38d1d712-31ac-4112-ab03-bf6076743cef")
 		)
 		(fp_rect
 			(start -9.525 -9.525)
