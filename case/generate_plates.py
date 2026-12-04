@@ -133,6 +133,18 @@ def add_holes(b, holes):
         b.Add(fp)
 
 
+def order_number_marker(b, x, y, layer, mirrored):
+    """Text where JLCPCB prints its order number instead of a visible spot."""
+    t = pcbnew.PCB_TEXT(b)
+    t.SetText("JLCJLCJLCJLC")
+    t.SetLayer(layer)
+    t.SetMirrored(mirrored)
+    t.SetTextSize(pcbnew.VECTOR2I(F(1.0), F(1.0)))
+    t.SetTextThickness(F(0.15))
+    t.SetPosition(pcbnew.VECTOR2I(F(x), F(y)))
+    b.Add(t)
+
+
 def new_board(thickness):
     b = pcbnew.BOARD()
     b.GetDesignSettings().SetBoardThickness(F(thickness))
@@ -150,12 +162,16 @@ def main():
     rounded_rect(plate, encoder[0], encoder[1], ENCODER_CUT_W, ENCODER_CUT_H, CUT_R)
     rounded_rect(plate, reset[0], reset[1], RESET_CUT, RESET_CUT, CUT_R)
     add_holes(plate, holes)
+    # hidden side of the plate (faces the PCB), between the Pro Micro slot and H6
+    order_number_marker(plate, promicro_x, Y0 + PROMICRO_SLOT_D + 3.6, pcbnew.B_SilkS, True)
     os.makedirs(os.path.dirname(OUT_PLATE), exist_ok=True)
     pcbnew.SaveBoard(OUT_PLATE, plate)
 
     bottom = new_board(1.6)
     outline(bottom)
     add_holes(bottom, holes)
+    # top side of the bottom plate faces the PCB and is hidden after assembly
+    order_number_marker(bottom, (X0 + X1) / 2, (Y0 + Y1) / 2, pcbnew.F_SilkS, False)
     os.makedirs(os.path.dirname(OUT_BOTTOM), exist_ok=True)
     pcbnew.SaveBoard(OUT_BOTTOM, bottom)
 
