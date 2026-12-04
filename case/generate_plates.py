@@ -129,6 +129,7 @@ def add_holes(b, holes):
         fp = pcbnew.FootprintLoad(HOLE_LIB, "MountingHole_2.2mm_M2")
         fp.SetPosition(pcbnew.VECTOR2I(F(x), F(y)))
         fp.SetReference(ref)
+        fp.Reference().SetLayer(pcbnew.F_Fab)  # keep designators off the silkscreen
         b.Add(fp)
 
 

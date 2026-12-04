@@ -278,18 +278,6 @@
 			(layer "F.Fab")
 			(uuid "d2e582a2-d015-4cd5-8e06-be12fd2217eb")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "fa917d73-83b4-41c9-b064-b7e3f59c9080")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -552,18 +540,6 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "1a166500-1e78-455a-bab9-bca2462c0929")
-		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "b84dabbc-5771-4957-ac56-5f88effbcf26")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
 		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
@@ -828,18 +804,6 @@
 			(layer "F.Fab")
 			(uuid "c4a741d7-c7c0-4b68-bfc5-474a11670111")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "d71512d0-8521-43a8-a361-c71e7b80ddd3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -1102,18 +1066,6 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "d1b10e62-4175-43a4-9662-e46f70086caa")
-		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "34c2b225-18f1-48d9-be08-6f14c97934cb")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
 		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
@@ -1378,18 +1330,6 @@
 			(layer "F.Fab")
 			(uuid "6d4d9dd5-d4ed-47ce-95de-4473e98824af")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "d7cd5c36-c6f9-498d-9301-4e90e07fcbb6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -1652,18 +1592,6 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "ea0e95ec-93ee-48c2-b187-54891acda069")
-		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "b706ac14-0fb3-4e5c-b549-b384d6720ece")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
 		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
@@ -1928,18 +1856,6 @@
 			(layer "F.Fab")
 			(uuid "28f08d5f-25bc-4358-b9d5-72ef8c428615")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "78da3847-245c-459d-aecd-ee422024d815")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -2202,18 +2118,6 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "06e7afd9-a9a2-4b1f-a01d-f60f787c0dd1")
-		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "09120e66-43a6-4c85-8c73-fa262620517b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
 		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
@@ -2478,18 +2382,6 @@
 			(layer "F.Fab")
 			(uuid "49efc031-9113-4eb8-ac6e-a045eaea8d81")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "67a7ffe3-e327-4182-869e-201e8e87ff3c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -2752,18 +2644,6 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "652553a8-97ae-4850-ae08-03e63286f957")
-		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "0bfd46af-cdb7-4b11-af95-cd9928584a4d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
 		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
@@ -3028,18 +2908,6 @@
 			(layer "F.Fab")
 			(uuid "9026b374-2a05-49c1-8db9-e237276a55c7")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "17a5a2e4-26f5-48dd-abf3-5eb973664348")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -3302,18 +3170,6 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "b92910a8-9973-4620-92d9-aeff2bcc6ff8")
-		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "6793df2c-b958-4562-b8b4-d09881114a38")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
 		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
@@ -3578,18 +3434,6 @@
 			(layer "F.Fab")
 			(uuid "e4b42942-b554-483c-8c81-93c6b9e43163")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "8a98835b-d57c-46b4-9555-55a794efeb34")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -3852,18 +3696,6 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "985ea1eb-3f0e-4871-b9de-233cf010f868")
-		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "c2d009a7-01f5-4cc5-a02e-7be8ef63eefd")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
 		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
@@ -4128,18 +3960,6 @@
 			(layer "F.Fab")
 			(uuid "67a7f4f0-e186-4113-b2e5-f9917f6fbba7")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "563473a7-b7f7-46a8-899d-14c8d056c102")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -4221,7 +4041,7 @@
 		(property "Reference" "H9"
 			(at 0 -3.15 0)
 			(unlocked yes)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "7c0a66df-42d2-4191-a1b7-0173f169f9b0")
 			(effects
 				(font
@@ -4501,18 +4321,6 @@
 			(layer "F.Fab")
 			(uuid "4b079848-206f-4cb3-83fd-2d255fce7381")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "8dcfbb5f-9830-4b74-9d7b-f3013fde3cd3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -4594,7 +4402,7 @@
 		(property "Reference" "H3"
 			(at 0 -3.15 0)
 			(unlocked yes)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "df831d58-a973-4a08-9e5a-5b9aa5e49c18")
 			(effects
 				(font
@@ -4874,18 +4682,6 @@
 			(layer "F.Fab")
 			(uuid "12e7e318-90b9-4bc3-80df-6351b0113483")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "ad709ceb-ded3-450b-972a-f89d389d1b64")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -4967,7 +4763,7 @@
 		(property "Reference" "H10"
 			(at 0 -3.15 0)
 			(unlocked yes)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "78cd4fac-e025-4935-ac03-4a236fb56773")
 			(effects
 				(font
@@ -5247,18 +5043,6 @@
 			(layer "F.Fab")
 			(uuid "151cb20d-447d-4888-bcc0-e902874530e6")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "00ff5454-7d53-4595-a608-4f7c99e682be")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -5340,7 +5124,7 @@
 		(property "Reference" "H4"
 			(at 0 -3.15 0)
 			(unlocked yes)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "c123e866-e200-49ac-b38a-f3c55277348e")
 			(effects
 				(font
@@ -5620,18 +5404,6 @@
 			(layer "F.Fab")
 			(uuid "cdd2553e-6594-44b2-901c-13c73b7d0554")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "4a21d2fb-148a-4d86-98f0-fb854c1f47e3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -5894,18 +5666,6 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "6e762605-ce87-47fe-861c-45930dd6627c")
-		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "9f9a696a-2702-465e-8bae-962a7db7246f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
 		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
@@ -6170,18 +5930,6 @@
 			(layer "F.Fab")
 			(uuid "4cd8e4e9-c1af-45f2-ab92-204980fa1249")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "e46d3d38-26e6-4e2e-bc92-1c4e013116b9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -6444,18 +6192,6 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "9db9271f-56aa-4b92-b5cb-a86bdf5837db")
-		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "a5eab960-b512-4084-9073-1af8d72da899")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
 		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
@@ -6720,18 +6456,6 @@
 			(layer "F.Fab")
 			(uuid "7cdd5823-c975-4965-84a2-9b09943b24b5")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "629b2e24-9fca-4247-981e-e3a6aae72bc3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -6994,18 +6718,6 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "ce81d7b7-e2b9-4de8-b70b-46947ad5143a")
-		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "4db33580-1b41-412d-ba40-874e41b5f127")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
 		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
@@ -7270,18 +6982,6 @@
 			(layer "F.Fab")
 			(uuid "943cceaf-852f-42e5-8bda-83c8c818d38b")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "f34cf037-bd74-41c3-8573-b3791edc515c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -7544,18 +7244,6 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "4fee7f0f-7aa4-4fb7-877f-407a595df015")
-		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "19cbacf3-4760-4276-a0e9-799310d0f5a7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
 		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
@@ -7820,18 +7508,6 @@
 			(layer "F.Fab")
 			(uuid "574027ab-fa8a-402b-aeb6-c637179282af")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "7eada9ea-1021-4a05-a374-6704cdb95a92")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -8094,18 +7770,6 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "28426b04-24a9-4671-9500-841cfa232895")
-		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "9dca1a6a-61e5-40d7-89dd-db99306a550f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
 		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
@@ -8370,18 +8034,6 @@
 			(layer "F.Fab")
 			(uuid "23e4116a-6fbc-4464-b071-25b6b3514ef6")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "3f430e4f-22bb-4f45-8c7f-ce489068259f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -8644,18 +8296,6 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "7840502b-02e5-4ce8-9562-2973cc01615e")
-		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "458a93ba-317a-4e75-b9b5-6d0dd4302d2f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
 		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
@@ -8920,18 +8560,6 @@
 			(layer "F.Fab")
 			(uuid "cd810aed-46f6-43ce-9142-304c62c515cc")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "58b186ee-d72d-409a-93f7-39828aa14e64")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -9194,18 +8822,6 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "64805a61-331a-4326-aae8-8aa66319d614")
-		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "53da18f5-8c2f-4b0b-85e8-c066dbec12a6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
 		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
@@ -9808,18 +9424,6 @@
 			(layer "F.Fab")
 			(uuid "f1c5184c-e16d-463d-b1e1-28554663fd19")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "05956562-87db-48eb-9890-ba24a8caf3eb")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -10083,18 +9687,6 @@
 			(layer "F.Fab")
 			(uuid "8eeff0c5-0f14-4f2f-aa25-81655d4d5336")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "f6e29697-bbc0-420c-b4b6-587f5a89e130")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -10176,7 +9768,7 @@
 		(property "Reference" "H5"
 			(at 0 -3.15 0)
 			(unlocked yes)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "7f2e660c-beb6-41ef-879a-a15a33362780")
 			(effects
 				(font
@@ -10274,7 +9866,7 @@
 		(property "Reference" "H7"
 			(at 0 -3.15 0)
 			(unlocked yes)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "2aeb463d-041c-437a-9c88-2ad8ae7d0b5a")
 			(effects
 				(font
@@ -10554,18 +10146,6 @@
 			(layer "F.Fab")
 			(uuid "318c8569-98e1-4869-815f-0b7c50c77ef2")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "375ff35c-b2cd-4873-b1df-e7deef9af0fe")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -10829,18 +10409,6 @@
 			(layer "F.Fab")
 			(uuid "bb05b688-31d3-4d47-98ce-23f710db8fa1")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "3cf9716a-f78a-4464-853e-0a8a571f5bad")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -10922,7 +10490,7 @@
 		(property "Reference" "H6"
 			(at 0 -3.15 0)
 			(unlocked yes)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "b10a21a4-85a8-4cf4-b5d7-6d53b261926d")
 			(effects
 				(font
@@ -11020,7 +10588,7 @@
 		(property "Reference" "H8"
 			(at 0 -3.15 0)
 			(unlocked yes)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "320c7603-ffb9-453a-b830-b740388016d7")
 			(effects
 				(font
@@ -11676,18 +11244,6 @@
 			(layer "F.Fab")
 			(uuid "52c5ac64-6cc4-4b16-9c8b-e4f7b0507681")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "fe17347f-1ddc-4164-b638-ad8f12ea8287")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -11950,18 +11506,6 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "215bfb22-02bd-4327-8bfe-e37bf01186ac")
-		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "34676c97-eaeb-449b-b5fb-0796d9f07974")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
 		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
@@ -12226,18 +11770,6 @@
 			(layer "F.Fab")
 			(uuid "28e19c2a-3b82-496b-b876-242fe2e28657")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "24c95b61-04fa-4da7-b3ec-41d6eeade5a4")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -12500,18 +12032,6 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "6f6cb5d6-8b24-4c32-8bca-bc974668d1a1")
-		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "9acb2bfa-f825-476f-892b-a29e01d0cc93")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
 		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
@@ -12776,18 +12296,6 @@
 			(layer "F.Fab")
 			(uuid "0676fc51-049f-4756-92fd-892cee1885aa")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "61f5505a-73c8-4501-be0d-a82241f0e2e5")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -13050,18 +12558,6 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "01b5ea00-4015-415b-a689-e49105df1925")
-		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "9b425667-9771-4501-84b4-4e15f68c734a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
 		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
@@ -13326,18 +12822,6 @@
 			(layer "F.Fab")
 			(uuid "36e628cb-bda1-4b0f-917b-9835fb751b01")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "c949cac9-b80d-4292-a5ce-a068a2e293f0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -13601,18 +13085,6 @@
 			(layer "F.Fab")
 			(uuid "e65db521-7041-4a57-afc1-cb306b18c764")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "e3d1a170-d16f-475a-90c1-4cb7013ef420")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -13694,7 +13166,7 @@
 		(property "Reference" "H12"
 			(at 0 -3.15 0)
 			(unlocked yes)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "09df42b9-6f35-4192-b45a-a5ba418e219a")
 			(effects
 				(font
@@ -13792,7 +13264,7 @@
 		(property "Reference" "H2"
 			(at 0 -3.15 0)
 			(unlocked yes)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "a869ae4b-4c7d-4906-989a-3ef9ca0ea354")
 			(effects
 				(font
@@ -14072,18 +13544,6 @@
 			(layer "F.Fab")
 			(uuid "7b80eb6b-84b7-4252-9656-31e0cf6ab426")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "a8237d49-e49d-4c7d-801f-c2535c543235")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -14165,7 +13625,7 @@
 		(property "Reference" "H1"
 			(at 0 -3.15 0)
 			(unlocked yes)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "fcc8014d-5edc-4998-b143-d79fb4bad90c")
 			(effects
 				(font
@@ -14445,18 +13905,6 @@
 			(layer "F.Fab")
 			(uuid "b5a8103f-ad44-4359-8d9d-041c9c9cb149")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "ee7379e5-5f00-47de-904c-96614a06ecd6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -14719,18 +14167,6 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "1bb3e9b7-c8f5-4b9c-b340-88e833fbc4d8")
-		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "a482e3ae-cb2a-4fbc-b2d9-a2c105b2efbd")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
 		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
@@ -14995,18 +14431,6 @@
 			(layer "F.Fab")
 			(uuid "d7559ba3-8b9d-43c1-9396-3cdc984e02fe")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "c1ac2441-1fcc-450a-9b34-ed66ec5a8ed0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -15269,18 +14693,6 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "1f686549-90e8-4708-945d-e9a7a47ec6ae")
-		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "c7d1adcb-9732-4ee0-83a1-c130987c45b6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
 		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
@@ -15545,18 +14957,6 @@
 			(layer "F.Fab")
 			(uuid "ded0ef16-30d4-4cee-bea7-0d6e7a17effe")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "b56e5f1a-a0cf-401e-9ee5-84bb2442f27e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -15819,18 +15219,6 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "fb3d4b79-e28a-40e8-bce9-65bb4a38badd")
-		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "7672aa05-1453-4314-ab76-aff64c8f418a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
 		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
@@ -16095,18 +15483,6 @@
 			(layer "F.Fab")
 			(uuid "9a1f65fe-fe47-4fa5-8846-11c8f5c565ce")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "db17a151-5930-4648-a131-42fab7accc8b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -16369,18 +15745,6 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "6a2a0f4c-fa27-4e11-a6ce-47babf5964cb")
-		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "b6fcd59d-fb00-433c-8021-d08b7a52c82c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
 		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
@@ -16645,18 +16009,6 @@
 			(layer "F.Fab")
 			(uuid "57c63da0-d78c-44ed-b14a-06c7c1c81fec")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "099add5c-62fc-4da3-ab79-31eb4cd9ae14")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -16919,18 +16271,6 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "31a11171-b7e3-4bb7-b5ab-32c66d4d93b7")
-		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "bfa05c7c-97ea-468b-9cc6-27c974eee10a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
 		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
@@ -17195,18 +16535,6 @@
 			(layer "F.Fab")
 			(uuid "6b8ac66f-e6b3-41b7-a62c-65738bbae26c")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "7d5a81c1-d310-4d7f-95c0-e719be66b0e2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -17470,18 +16798,6 @@
 			(layer "F.Fab")
 			(uuid "55bd935b-7a37-4660-acab-bdc22ac5d0e6")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "4affca8b-953e-4f8a-9683-b4a9a33fbab6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -17563,7 +16879,7 @@
 		(property "Reference" "H11"
 			(at 0 -3.15 0)
 			(unlocked yes)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "61a8a1b8-5748-44c4-bf84-a1b422892972")
 			(effects
 				(font
@@ -17843,18 +17159,6 @@
 			(layer "F.Fab")
 			(uuid "d51e0e11-471d-47e8-ba25-c70d4951fb92")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "7f2e17d5-c4ef-48c9-8521-9440ef8d4107")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -18117,18 +17421,6 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "faba6b09-c8e1-4872-91c3-411101aa0573")
-		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "54ce2582-fb6d-49e1-acbd-e044f6e98585")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
 		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
@@ -18393,18 +17685,6 @@
 			(layer "F.Fab")
 			(uuid "d88d7a83-103f-4cff-bc04-424188f57ea7")
 		)
-		(fp_text user "REF**"
-			(at 1.725 -8.975 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "ef2a8355-14e6-4de2-b819-58951274a287")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(fp_text user "SW_Kailh_Choc_V2_Hotswap_1u"
 			(at 1.725 4.025 0)
 			(unlocked yes)
@@ -18596,16 +17876,292 @@
 			(layer "F.Fab")
 			(uuid "a6640f10-c53b-4879-afb5-00774570ed54")
 		)
-		(fp_text user "REF**"
-			(at 0 -16.27 0)
-			(unlocked yes)
+		(fp_text user "RAW"
+			(at -9.45 -13.97 0)
 			(layer "F.SilkS")
-			(uuid "71c73659-26a7-409e-b1ad-d062ee3a4cc5")
+			(uuid "fdd5ad89-13d0-492d-b67a-c6bd6ac3a175")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
+				(justify right)
+			)
+		)
+		(fp_text user "GND"
+			(at -9.45 -11.43 0)
+			(layer "F.SilkS")
+			(uuid "de22979c-0e01-4063-b0db-57ffd85fc93a")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify right)
+			)
+		)
+		(fp_text user "RST"
+			(at -9.45 -8.89 0)
+			(layer "F.SilkS")
+			(uuid "a0594067-2b28-40b2-a5fa-5910f6ccbf94")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify right)
+			)
+		)
+		(fp_text user "VCC"
+			(at -9.45 -6.35 0)
+			(layer "F.SilkS")
+			(uuid "13f7803b-dbc3-4fea-a9aa-2db11964360d")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify right)
+			)
+		)
+		(fp_text user "A3"
+			(at -9.45 -3.81 0)
+			(layer "F.SilkS")
+			(uuid "46f1d7aa-b62e-4f6d-838e-e4187462d7bd")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify right)
+			)
+		)
+		(fp_text user "A2"
+			(at -9.45 -1.27 0)
+			(layer "F.SilkS")
+			(uuid "bc987372-c402-465e-b9af-39ddfadaee72")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify right)
+			)
+		)
+		(fp_text user "A1"
+			(at -9.45 1.27 0)
+			(layer "F.SilkS")
+			(uuid "c67195f1-2b12-4f60-9822-c8afc6bb2670")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify right)
+			)
+		)
+		(fp_text user "A0"
+			(at -9.45 3.81 0)
+			(layer "F.SilkS")
+			(uuid "6432b53d-9e0f-44c1-8ad0-bec4e08c8f30")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify right)
+			)
+		)
+		(fp_text user "15"
+			(at -9.45 6.35 0)
+			(layer "F.SilkS")
+			(uuid "41b67e20-a7a8-4115-aae4-611ff9cb3ed5")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify right)
+			)
+		)
+		(fp_text user "14"
+			(at -9.45 8.89 0)
+			(layer "F.SilkS")
+			(uuid "775a5d82-ca29-4f0b-84b0-96c79de0b176")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify right)
+			)
+		)
+		(fp_text user "16"
+			(at -9.45 11.43 0)
+			(layer "F.SilkS")
+			(uuid "e6540d41-22e1-4634-a26b-038cc97ec6d4")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify right)
+			)
+		)
+		(fp_text user "10"
+			(at -9.45 13.97 0)
+			(layer "F.SilkS")
+			(uuid "b5e22bf1-8b8d-47d2-896d-24d940fde635")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify right)
+			)
+		)
+		(fp_text user "TXO"
+			(at 9.449999 -13.97 0)
+			(layer "F.SilkS")
+			(uuid "d2bd1f69-fc48-4fa4-aa8e-72a5774e7d8b")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify left)
+			)
+		)
+		(fp_text user "RXI"
+			(at 9.449999 -11.43 0)
+			(layer "F.SilkS")
+			(uuid "3de679d7-258d-42f9-b466-a621b7b2d825")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify left)
+			)
+		)
+		(fp_text user "GND"
+			(at 9.449999 -8.89 0)
+			(layer "F.SilkS")
+			(uuid "65dcab81-0d8a-4720-8131-6f2e9ddde37e")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify left)
+			)
+		)
+		(fp_text user "GND"
+			(at 9.449999 -6.35 0)
+			(layer "F.SilkS")
+			(uuid "c0deff99-baba-4abd-8653-db2f55241618")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify left)
+			)
+		)
+		(fp_text user "2"
+			(at 9.449999 -3.81 0)
+			(layer "F.SilkS")
+			(uuid "c04ae4c0-199b-4d10-9493-01c76433b77e")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify left)
+			)
+		)
+		(fp_text user "3"
+			(at 9.449999 -1.27 0)
+			(layer "F.SilkS")
+			(uuid "afe93918-9511-4fb8-8e4e-2f985b906759")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify left)
+			)
+		)
+		(fp_text user "4"
+			(at 9.449999 1.27 0)
+			(layer "F.SilkS")
+			(uuid "c73a93f5-1178-4414-8d57-6be00bdab9b6")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify left)
+			)
+		)
+		(fp_text user "5"
+			(at 9.449999 3.81 0)
+			(layer "F.SilkS")
+			(uuid "51e8004d-c8ec-43b5-a08f-afcd8204b07f")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify left)
+			)
+		)
+		(fp_text user "6"
+			(at 9.449999 6.35 0)
+			(layer "F.SilkS")
+			(uuid "ddabb291-43cc-45b4-9925-324ddb2b075e")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify left)
+			)
+		)
+		(fp_text user "7"
+			(at 9.449999 8.89 0)
+			(layer "F.SilkS")
+			(uuid "926b9a34-20fb-4e09-88a9-473b0815716f")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify left)
+			)
+		)
+		(fp_text user "8"
+			(at 9.449999 11.43 0)
+			(layer "F.SilkS")
+			(uuid "96871580-d6a2-49df-971a-13ad81278976")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify left)
+			)
+		)
+		(fp_text user "9"
+			(at 9.449999 13.97 0)
+			(layer "F.SilkS")
+			(uuid "0b758779-d0e8-403f-ae10-48ce6c33b2d7")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify left)
 			)
 		)
 		(fp_text user "ProMicro_Conthrough_FaceDown"
